@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Parser AI Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <span class="brand-mark">RP</span>
+          <div>
+            <strong>Resume Parser</strong>
+            <small>AI screening prototype</small>
+          </div>
+        </div>
+        <div class="topbar-status">
+          <span></span>
+          Ready to parse
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Internship Task 01</p>
+          <h1>Turn resumes into structured candidate profiles.</h1>
+          <p>
+            Extract candidate details, organize resume information, compare skills with a job role,
+            and generate a short HR-ready screening summary.
+          </p>
+        </div>
+        <div class="hero-metrics" aria-label="Parser features">
+          <div>
+            <strong>8</strong>
+            <span>profile fields</span>
+          </div>
+          <div>
+            <strong>AI</strong>
+            <span>screening logic</span>
+          </div>
+          <div>
+            <strong>JSON</strong>
+            <span>structured export</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <div class="panel input-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Step 1</p>
+              <h2>Resume Input</h2>
+            </div>
+            <button class="ghost-button" id="loadSample">Load Sample</button>
+          </div>
+
+          <label for="resumeFile">Upload text resume</label>
+          <input id="resumeFile" type="file" accept=".txt,.md,.csv" />
+
+          <label for="resumeText">Or paste resume text</label>
+          <textarea id="resumeText" spellcheck="false" placeholder="Paste candidate resume text here..."></textarea>
+          <div class="input-meta">
+            <span id="wordCount">0 words</span>
+            <button class="text-button" id="clearResume" type="button">Clear</button>
+          </div>
+
+          <label for="jobSkills">Target job skills</label>
+          <input
+            id="jobSkills"
+            value="Python, Machine Learning, SQL, NLP, React"
+            placeholder="Example: Python, SQL, Machine Learning"
+          />
+
+          <button class="primary-button" id="parseResume">Parse Resume</button>
+        </div>
+
+        <div class="panel output-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Step 2</p>
+              <h2>Candidate Profile</h2>
+            </div>
+            <button class="ghost-button" id="downloadJson" disabled>Export JSON</button>
+          </div>
+
+          <div class="score-card" id="scoreCard">
+            <div class="decision-row">
+              <span>Candidate Match</span>
+              <b class="decision-pill">Waiting</b>
+            </div>
+            <strong>--%</strong>
+            <div class="score-track"><i style="width: 0%"></i></div>
+            <small>Parse a resume to calculate fit.</small>
+          </div>
+
+          <div class="chip-section">
+            <span class="chip-label">Matched skills</span>
+            <div class="chip-row" id="skillChips">
+              <span class="chip muted-chip">No skills parsed yet</span>
+            </div>
+          </div>
+
+          <div class="result-grid" id="results">
+            <div class="empty-state">Extracted resume details will appear here.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="analysis-grid">
+        <div class="panel">
+          <p class="eyebrow">Step 3</p>
+          <h2>Strengths</h2>
+          <ul class="insight-list" id="strengths">
+            <li>No resume parsed yet.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="eyebrow">Step 4</p>
+          <h2>Skill Gaps</h2>
+          <ul class="insight-list" id="gaps">
+            <li>No resume parsed yet.</li>
+          </ul>
+        </div>
+        <div class="panel summary-panel">
+          <p class="eyebrow">Step 5</p>
+          <div class="summary-heading">
+            <h2>Recommendation</h2>
+            <button class="text-button" id="copySummary" type="button" disabled>Copy</button>
+          </div>
+          <p id="summaryText">Run the parser to generate a short screening recommendation.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
