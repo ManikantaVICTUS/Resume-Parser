@@ -1,33 +1,43 @@
-# Resume Parser AI Prototype
+# Resume Parser
 
-This project is the first AI internship task: **Resume Parser**.
+## Overview
+Resume Parser is an AI-powered web application that automatically extracts and organizes important information from resumes. It converts unstructured resume data into a structured format, making candidate screening easier and faster.
 
-## What It Does
+## Features
+- Extract personal details
+- Detect skills from resumes
+- Extract education details
+- Analyze work experience
+- Parse certifications
+- User-friendly interface
+- Fast resume processing
 
-- Accepts resume text by upload or paste.
-- Extracts candidate details such as name, email, phone, LinkedIn, location, education, experience, projects, and skills.
-- Compares detected skills with target job skills.
-- Calculates a candidate match score.
-- Shows strengths, skill gaps, and an HR screening recommendation.
-- Exports the parsed result as a JSON file.
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- AI/NLP Concepts
 
-## How To Run
+## Installation
+1. Clone the repository:
+git clone https://github.com/ManikantaVICTUS/Resume-Parser.git
 
-Open `index.html` in a browser, or use the local server URL:
+2. Open the project folder:
+cd Resume-Parser
 
-```text
-http://127.0.0.1:5173/
-```
+3. Run the project:
+Open index.html in your browser
 
-## How To Test
+## Usage
+- Upload a resume file
+- Process the resume
+- View extracted details in a structured format
 
-1. Click **Load Sample**.
-2. Click **Parse Resume**.
-3. Check the extracted candidate profile, match score, strengths, skill gaps, and recommendation.
-4. Click **Export JSON** to download the structured output.
+## Future Enhancements
+- PDF and DOCX support
+- AI-based skill matching
+- Job recommendation system
+- Database integration
 
-## Files
-
-- `index.html` - main page structure
-- `styles.css` - responsive UI styling
-- `script.js` - resume parsing and scoring logic
+## Author
+Manikanta
